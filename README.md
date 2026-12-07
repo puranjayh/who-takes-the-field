@@ -10,7 +10,7 @@ Curated by Brendan McCaffery, George Ross, and Puranjay Haldankar.
 - `objects/`: one page per object, with the label, catalog details, a close-up detail, and links to related objects
 - `pairs.html`: the three comparisons from the précis, side by side
 - `sources.html`: MLA works cited
-- `reflections.pdf`: each group member's reflection questions
+- `reflections.html`: each group member's reflection questions (also as `reflections.pdf`)
 
 ## Editing
 

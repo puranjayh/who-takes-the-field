@@ -301,6 +301,33 @@ a:hover { color: var(--gold); }
 }
 .pair p { margin: 0; }
 
+/* ---------- reflections ---------- */
+
+.reflection { border-top: 1px solid var(--rule); }
+.reflection > h2 { color: var(--ink); }
+.reflection ul { margin: 0; padding: 0; list-style: none; }
+.reflection > div > ul > li { margin: 0 0 1.4rem; }
+.reflection ul ul { margin-top: 0.4rem; }
+.reflection ul ul li {
+  position: relative;
+  margin: 0 0 0.55rem;
+  padding-left: 1.1rem;
+}
+.reflection ul ul li::before {
+  content: "";
+  position: absolute; left: 0; top: 0.78em;
+  width: 0.45rem; border-top: 1px solid var(--gold);
+}
+.reflection .q {
+  display: block;
+  font-family: var(--type);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.reflection p.q { margin: 0 0 0.4rem; text-indent: 0; }
+.reflection p, .reflection p + p { text-indent: 0; margin-top: 0; }
+
 /* ---------- works cited ---------- */
 
 .cited { margin: 0; padding: 0; list-style: none; }
